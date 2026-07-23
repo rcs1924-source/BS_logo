@@ -1,0 +1,633 @@
+/* ==========================================================================
+   B&S TRAINING - ESTILOS PERSONALIZADOS WORDPRESS (SECTOR FARMACÉUTICO)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&family=Orbitron:wght@700;800;900&display=swap');
+
+:root {
+  --pharma-primary: #0F172A;      /* Azul Marino Profundo */
+  --pharma-secondary: #1E3E62;    /* Azul Corporativo */
+  --pharma-accent: #00ADB5;       /* Cian Farmacéutico */
+  --pharma-teal: #00D2C8;         /* Verde Agua Neón */
+  --pharma-gold: #F8B400;         /* Dorado Acento CTA */
+  --pharma-light: #F8FAFC;        /* Gris Claro Fondo */
+  --pharma-card: #FFFFFF;         /* Blanco puro */
+  --pharma-text: #334155;         /* Texto Principal */
+  --pharma-text-muted: #64748B;   /* Texto Secundario */
+  --pharma-glass: rgba(255, 255, 255, 0.85);
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 20px 40px -15px rgba(0, 173, 181, 0.2);
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Reset y Bases */
+.pharma-body-wrapper {
+  font-family: 'Montserrat', sans-serif;
+  color: var(--pharma-text);
+  background-color: var(--pharma-light);
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.pharma-body-wrapper * {
+  box-sizing: border-box;
+}
+
+.pharma-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Tipografía */
+.pharma-heading-xl {
+  font-family: 'Outfit', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--pharma-primary);
+  letter-spacing: -0.02em;
+}
+
+.pharma-heading-lg {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--pharma-primary);
+}
+
+.pharma-heading-md {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--pharma-primary);
+}
+
+.pharma-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  background: rgba(0, 173, 181, 0.1);
+  color: var(--pharma-accent);
+  border: 1px solid rgba(0, 173, 181, 0.25);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Topbar Superior */
+.pharma-topbar {
+  background-color: var(--pharma-primary);
+  color: #FFFFFF;
+  padding: 8px 0;
+  font-size: 0.85rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pharma-topbar-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pharma-topbar-info {
+  display: flex;
+  gap: 24px;
+}
+
+.pharma-topbar-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pharma-social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.pharma-social-links a {
+  color: #FFFFFF;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.pharma-social-links a:hover {
+  background: var(--pharma-accent);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Header Fijo y Navegación */
+.pharma-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--pharma-glass);
+  backdrop-filter: blur(12px);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+
+.pharma-nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+}
+
+.pharma-brand-logo img {
+  height: 64px;
+  width: auto;
+  max-width: 340px;
+  object-fit: contain;
+  transition: var(--transition);
+}
+
+@media (max-width: 768px) {
+  .pharma-brand-logo img {
+    height: 48px;
+    max-width: 260px;
+  }
+}
+
+.pharma-logo-icon {
+  width: 44px;
+  height: 44px;
+  background: linear-gradient(135deg, var(--pharma-accent), var(--pharma-secondary));
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: 900;
+  font-size: 1.4rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.pharma-logo-text h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--pharma-primary);
+  margin: 0;
+  line-height: 1;
+}
+
+.pharma-logo-text span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--pharma-accent);
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.pharma-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pharma-menu a {
+  text-decoration: none;
+  color: var(--pharma-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: var(--transition);
+  position: relative;
+  padding: 6px 0;
+}
+
+.pharma-menu a:hover,
+.pharma-menu a.active {
+  color: var(--pharma-accent);
+}
+
+.pharma-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: var(--pharma-accent);
+  transition: var(--transition);
+}
+
+.pharma-menu a:hover::after,
+.pharma-menu a.active::after {
+  width: 100%;
+}
+
+.pharma-btn-primary {
+  background: linear-gradient(135deg, var(--pharma-accent), #00939a);
+  color: #FFFFFF;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+  border: none;
+  cursor: pointer;
+}
+
+.pharma-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  background: linear-gradient(135deg, var(--pharma-teal), var(--pharma-accent));
+}
+
+/* Banner Rotativo (Hero Slider) */
+.pharma-hero-slider {
+  position: relative;
+  height: 620px;
+  overflow: hidden;
+  background: var(--pharma-primary);
+}
+
+.pharma-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+  display: flex;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+}
+
+.pharma-slide.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.pharma-slide-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.75) 60%, rgba(15, 23, 42, 0.3) 100%);
+}
+
+.pharma-slide-content {
+  position: relative;
+  z-index: 2;
+  color: #FFFFFF;
+  max-width: 680px;
+}
+
+.pharma-slide-content .pharma-heading-xl {
+  color: #FFFFFF;
+  margin: 16px 0 24px 0;
+}
+
+.pharma-slide-content p {
+  font-size: 1.15rem;
+  color: #E2E8F0;
+  margin-bottom: 32px;
+}
+
+.pharma-hero-controls {
+  position: absolute;
+  bottom: 32px;
+  right: 48px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.pharma-slider-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.pharma-slider-dot.active {
+  background: var(--pharma-accent);
+  width: 36px;
+  border-radius: 20px;
+}
+
+/* Sección Quiénes Somos */
+.pharma-section {
+  padding: 96px 0;
+}
+
+.pharma-bg-white {
+  background-color: #FFFFFF;
+}
+
+.pharma-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.pharma-about-img-box {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.pharma-about-img-box img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  display: block;
+}
+
+.pharma-experience-badge {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: var(--pharma-primary);
+  color: #FFFFFF;
+  padding: 20px 28px;
+  border-radius: var(--radius-md);
+  border-left: 6px solid var(--pharma-accent);
+  box-shadow: var(--shadow-md);
+}
+
+.pharma-exp-number {
+  font-family: 'Outfit', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: var(--pharma-accent);
+  line-height: 1;
+}
+
+/* Sección Servicios / Cursos */
+.pharma-services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 32px;
+  margin-top: 48px;
+}
+
+.pharma-service-card {
+  background: var(--pharma-card);
+  border-radius: var(--radius-md);
+  padding: 36px 28px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #E2E8F0;
+  transition: var(--transition);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.pharma-service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--pharma-accent);
+}
+
+.pharma-service-icon {
+  width: 64px;
+  height: 64px;
+  background: rgba(0, 173, 181, 0.08);
+  color: var(--pharma-accent);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+
+.pharma-service-btn {
+  margin-top: auto;
+  padding-top: 20px;
+  color: var(--pharma-accent);
+  font-weight: 700;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+/* Sección Noticias Automáticas (WP REST API) */
+.pharma-news-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+}
+
+.pharma-news-categories {
+  display: flex;
+  gap: 12px;
+}
+
+.pharma-cat-btn {
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #E2E8F0;
+  color: var(--pharma-text);
+  border: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.pharma-cat-btn.active,
+.pharma-cat-btn:hover {
+  background: var(--pharma-accent);
+  color: #FFFFFF;
+}
+
+.pharma-news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.pharma-news-card {
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #E2E8F0;
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.pharma-news-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.pharma-news-thumb {
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.pharma-news-body {
+  padding: 24px;
+}
+
+.pharma-news-date {
+  font-size: 0.8rem;
+  color: var(--pharma-text-muted);
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Ventana Modal (Lectura de Noticias y Detalle de Servicios) */
+.pharma-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  visibility: hidden;
+  transition: var(--transition);
+  padding: 24px;
+}
+
+.pharma-modal.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.pharma-modal-content {
+  background: #FFFFFF;
+  border-radius: var(--radius-md);
+  max-width: 800px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 40px;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+
+.pharma-modal-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: #F1F5F9;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.pharma-modal-close:hover {
+  background: #E2E8F0;
+  color: var(--pharma-primary);
+}
+
+/* Sección Contáctenos y Formulario */
+.pharma-contact-wrapper {
+  background: var(--pharma-primary);
+  color: #FFFFFF;
+  border-radius: var(--radius-lg);
+  padding: 64px;
+  box-shadow: var(--shadow-lg);
+}
+
+.pharma-contact-form input,
+.pharma-contact-form textarea,
+.pharma-contact-form select {
+  width: 100%;
+  padding: 14px 18px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: var(--radius-sm);
+  color: #FFFFFF;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  transition: var(--transition);
+}
+
+.pharma-contact-form input:focus,
+.pharma-contact-form textarea:focus {
+  outline: none;
+  border-color: var(--pharma-accent);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Botón Flotante WhatsApp */
+.pharma-whatsapp-float {
+  position: fixed;
+  bottom: 32px;
+  right: 32px;
+  width: 60px;
+  height: 60px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  z-index: 999;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.pharma-whatsapp-float:hover {
+  transform: scale(1.1);
+  color: #FFFFFF;
+}
+
+/* Footer */
+.pharma-footer {
+  background-color: #080D1A;
+  color: #94A3B8;
+  padding: 64px 0 32px 0;
+  font-size: 0.9rem;
+}
+
+/* Responsivo */
+@media (max-width: 992px) {
+  .pharma-grid-2 { grid-template-columns: 1fr; }
+  .pharma-heading-xl { font-size: 2.4rem; }
+  .pharma-hero-slider { height: 500px; }
+  .pharma-menu { display: none; }
+}
