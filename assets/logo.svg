@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 260" width="940" height="260">
+  <defs>
+    <!-- Gradiente Maletín -->
+    <linearGradient id="briefcaseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#404040" />
+      <stop offset="50%" stop-color="#181818" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+    
+    <!-- Gradiente Flecha Roja -->
+    <linearGradient id="redArrow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B71C1C" />
+      <stop offset="100%" stop-color="#CC1F28" />
+    </linearGradient>
+
+    <!-- Gradiente Flecha Azul -->
+    <linearGradient id="blueArrow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#005696" />
+      <stop offset="100%" stop-color="#0074BC" />
+    </linearGradient>
+
+    <filter id="softShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="3" dy="4" stdDeviation="3" flood-opacity="0.2" />
+    </filter>
+  </defs>
+
+  <g transform="translate(10, 10)">
+    <!-- 1. "BUSINESS & SALES" -->
+    <text x="10" y="85" font-family="'Orbitron', 'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="52" fill="#0074BC" letter-spacing="-0.5">
+      BUSINESS <tspan fill="#333333" font-size="42" font-weight="800">&amp;</tspan> SALES
+    </text>
+    
+    <!-- 2. "Training" ALINEADO A LA IZQUIERDA BAJO LA PALABRA SALES -->
+    <!-- 'SALES' comienza en X=440. 'Training' se alinea exactamente en X=442 -->
+    <text x="442" y="138" font-family="'Orbitron', 'Montserrat', 'Arial Black', sans-serif" font-weight="900" font-size="44" fill="#CC1F28" letter-spacing="-0.5">
+      Training
+    </text>
+
+    <!-- 3. SUBTÍTULO: Consultoría en Marketing y Gestión Comercial (Mismo estilo de fuente) -->
+    <text x="10" y="212" font-family="'Montserrat', 'Orbitron', Arial, sans-serif" font-weight="700" font-size="31" fill="#4A4A4A" letter-spacing="-0.2">
+      Consultoría en Marketing y Gestión Comercial
+    </text>
+
+    <!-- 4. ISOTIPO MALETÍN CON FLECHA RED/BLUE -->
+    <g transform="translate(680, 15)" filter="url(#softShadow)">
+      <!-- Asa del Maletín -->
+      <path d="M 52 34 L 52 20 C 52 14, 58 10, 66 10 L 90 10 C 98 10, 104 14, 104 20 L 104 34 C 96 34, 96 22, 90 22 L 66 22 C 58 22, 58 34, 52 34 Z" fill="#222222"/>
+
+      <!-- Cuerpo del Maletín con perspectiva -->
+      <path d="M 10 42 L 142 30 C 150 29, 156 34, 156 42 L 146 150 C 145 158, 138 164, 130 164 L 10 148 C 4 147, 0 140, 0 132 L 0 54 C 0 46, 4 42, 10 42 Z" fill="url(#briefcaseGrad)" />
+      
+      <!-- Cierre metálico -->
+      <rect x="70" y="40" width="14" height="12" rx="2" fill="#A0A0A0" />
+
+      <!-- Flecha 3D de crecimiento (Azul abajo, Roja arriba) -->
+      <path d="M -10 142 Q 45 115 118 48 L 136 34 L 172 46 L 152 78 L 134 62 Q 70 122 2 152 Z" fill="url(#blueArrow)" />
+      <path d="M -15 136 Q 40 105 112 32 L 132 14 L 176 42 L 146 58 L 128 40 Q 64 110 -4 144 Z" fill="url(#redArrow)" />
+    </g>
+  </g>
+</svg>
